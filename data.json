@@ -1,0 +1,22 @@
+[
+    {
+        "date": "2026-04-22",
+        "type": "qqq",
+        "duration": 20
+    },
+    {
+        "date": "2026-04-21",
+        "type": "aaa",
+        "duration": 11
+    },
+    {
+        "date": "2026-04-23",
+        "type": "zzz",
+        "duration": 3
+    },
+    {
+        "date": "2026-03-11",
+        "type": "qqq",
+        "duration": 3
+    }
+]
